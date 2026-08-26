@@ -4,7 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-<title>Aditi's Portfolio | Data Analyst</title>
+<title>Aditi Patil | Data Analyst & Business Analyst Portfolio</title>
+<meta name="description" content="Aditi Patil — Data Analyst with experience in SQL, Python, Power BI, and Tableau. Explore projects in dashboards, predictive modeling, and business analytics.">
+<meta property="og:title" content="Aditi Patil | Data Analyst Portfolio">
+<meta property="og:description" content="Data Analyst specializing in analytics, dashboards, and automation. SQL, Python, Power BI, Tableau.">
+<meta property="og:type" content="website">
 
 <!-- Google Font -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -23,7 +27,13 @@
 <nav class="navbar">
   <h2 class="logo">Aditi's Portfolio</h2>
 
-<ul class="nav-links">
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+<ul class="nav-links" id="navLinks">
   <li><a href="#about">About</a></li>
   <li><a href="#education">Education</a></li>
   <li><a href="#experience">Experience</a></li>
@@ -123,34 +133,40 @@ Data Analyst specializing in analytics, dashboards, and automation. I transform 
 
   <div class="timeline">
 
-    <!-- Item 1 -->
-    <div class="timeline-item left">
-      <div class="card">
-        <h3>Corsearch</h3>
-        <p class="role">Research Analyst</p>
-        <span class="date">November 2024 – Present</span>
-      </div>
-    </div>
+   <div class="timeline">
 
-    <!-- Item 2 -->
-    <div class="timeline-item right">
-      <div class="card">
-        <h3>SysNorth Digital Solutions</h3>
-        <p class="role">Fullstack Developer-Trainee</p>
-        <span class="date">June 2024- November 2024</span>
-      </div>
-    </div>
+  <div class="timeline">
 
-    <!-- Item 3 -->
-    <div class="timeline-item left">
-      <div class="card">
-        <h3>Unified Mentor</h3>
-        <p class="role">Data Analyst Intern</p>
-        <span class="date">July 2024 – August 2024</span>
-      </div>
+  <!-- Item 1 -->
+  <div class="timeline-item left">
+    <div class="card">
+      <h3>Corsearch</h3>
+      <p class="role">Research Analyst</p>
+      <span class="date">November 2024 – Present</span>
+      <ul class="card-bullets">
+        <li>Investigated and analyzed content across online marketplaces, e-commerce platforms, and social media to identify unauthorized use of clients' intellectual property, executing enforcement actions with hosting providers and platforms to remove infringing content.</li>
+        <li>Used <strong>Excel</strong> to track and prioritize enforcement cases — logging case volumes, takedown turnaround times, and success rates across client accounts.</li>
+        <li>Built <strong>Power BI</strong> dashboards to visualize enforcement trends and flag unusual activity patterns, providing the Client Management team with data-backed insights to refine investigation strategy.</li>
+        <li>Partnered with cross-functional teams to translate case-level findings into clear client reporting, supporting brand protection goals across multiple accounts.</li>
+      </ul>
     </div>
-
   </div>
+
+  <!-- Item 2 -->
+  <div class="timeline-item right">
+    <div class="card">
+      <h3>Unified Mentor</h3>
+      <p class="role">Data Analyst Intern</p>
+      <span class="date">July 2024 – August 2024</span>
+      <ul class="card-bullets">
+        <li>Analysed business datasets using <strong>Python</strong> and <strong>Advanced Excel</strong> to generate reports supporting stakeholder decision-making.</li>
+        <li>Developed interactive <strong>Power BI</strong> dashboards to track KPIs and automated reporting workflows, improving operational efficiency.</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+
 
 </section>
 
@@ -162,40 +178,51 @@ Data Analyst specializing in analytics, dashboards, and automation. I transform 
 
   <div class="skills-container">
 
-    <!-- Technical -->
-    <div class="skill-group">
-      <h3>Technical</h3>
-      <div class="skills-grid">
-        <div class="skill-box"><i class="fab fa-python"></i> Python</div>
-        <div class="skill-box"><i class="fas fa-database"></i> SQL</div>
-        <div class="skill-box"><i class="fas fa-file-excel"></i> Excel</div>
-        <div class="skill-box"><i class="fas fa-chart-line"></i> Analytical Thinking</div>
-      </div>
+  <!-- Programming & Databases -->
+  <div class="skill-group">
+    <h3>Programming & Databases</h3>
+    <div class="skills-grid">
+      <div class="skill-box"><i class="fab fa-python"></i> Python (Pandas, NumPy)</div>
+      <div class="skill-box"><i class="fas fa-database"></i> SQL</div>
+      <div class="skill-box"><i class="fas fa-code"></i> R</div>
+      <div class="skill-box"><i class="fas fa-server"></i> MySQL / BigQuery</div>
     </div>
-
-    <!-- BI -->
-    <div class="skill-group">
-      <h3>BI & Visualization</h3>
-      <div class="skills-grid">
-        <div class="skill-box"><i class="fas fa-chart-pie"></i> Power BI</div>
-        <div class="skill-box"><i class="fas fa-chart-bar"></i> Tableau</div>
-        <div class="skill-box"><i class="fas fa-file-alt"></i> Report Preparation</div>
-        <div class="skill-box"><i class="fas fa-lightbulb"></i> Storytelling</div>
-      </div>
-    </div>
-
-    <!-- Professional -->
-    <div class="skill-group">
-      <h3>Professional</h3>
-      <div class="skills-grid">
-        <div class="skill-box"><i class="fas fa-brain"></i> Problem Solving</div>
-        <div class="skill-box"><i class="fas fa-search"></i> Attention to Detail</div>
-        <div class="skill-box"><i class="fas fa-users"></i> Stakeholder Communication</div>
-        <div class="skill-box"><i class="fas fa-tasks"></i> Business Intelligence</div>
-      </div>
-    </div>
-
   </div>
+
+  <!-- BI & Reporting -->
+  <div class="skill-group">
+    <h3>BI & Reporting</h3>
+    <div class="skills-grid">
+      <div class="skill-box"><i class="fas fa-chart-pie"></i> Power BI (DAX, Power Query)</div>
+      <div class="skill-box"><i class="fas fa-chart-bar"></i> Tableau</div>
+      <div class="skill-box"><i class="fas fa-file-excel"></i> Advanced Excel (Pivot Tables, XLOOKUP)</div>
+      <div class="skill-box"><i class="fas fa-file-powerpoint"></i> PowerPoint Reporting</div>
+    </div>
+  </div>
+
+  <!-- Analytics & Statistics -->
+  <div class="skill-group">
+    <h3>Analytics & Statistics</h3>
+    <div class="skills-grid">
+      <div class="skill-box"><i class="fas fa-square-root-variable"></i> Hypothesis Testing</div>
+      <div class="skill-box"><i class="fas fa-chart-line"></i> Regression & A/B Testing</div>
+      <div class="skill-box"><i class="fas fa-diagram-project"></i> Predictive Modeling</div>
+      <div class="skill-box"><i class="fas fa-broom"></i> Data Cleaning & ETL</div>
+    </div>
+  </div>
+
+  <!-- Business & Research -->
+  <div class="skill-group">
+    <h3>Business & Research</h3>
+    <div class="skills-grid">
+      <div class="skill-box"><i class="fas fa-magnifying-glass"></i> Research & Investigation</div>
+      <div class="skill-box"><i class="fas fa-list-check"></i> Requirements Gathering</div>
+      <div class="skill-box"><i class="fas fa-users"></i> Stakeholder Communication</div>
+      <div class="skill-box"><i class="fas fa-lightbulb"></i> Process Improvement</div>
+    </div>
+  </div>
+
+</div>
 
 </section>
 
@@ -217,12 +244,9 @@ Data Analyst specializing in analytics, dashboards, and automation. I transform 
 
       <div class="tech">
         <span>SQL</span>
+        <p>Analyzed digital music store sales data using advanced SQL queries, including joins, subqueries, and window functions, to uncover top-selling genres, artists, and customer purchasing trends that could inform stocking and marketing decisions.</p>
       </div>
 
-
-      <p class="project-desc">Analyzed music store data using advanced SQL queries...</p>
-
-      
 
       <a href="https://github.com/adi-103/Music_Store_Analysis_Using_SQL" target="_blank" class="project-btn">
         View Project
@@ -283,7 +307,7 @@ Data Analyst specializing in analytics, dashboards, and automation. I transform 
 
     <!-- Project 5 -->
     <div class="project-card">
-      <img src="images/Automatidata.png" alt="Automatidata: Predicting Tippers for New York City Taxi">
+      <img src="images/Automatidata.jpg" alt="Automatidata: Predicting Tippers for New York City Taxi">
 
       <h3>Automatidata: Predicting Tippers for New York City Taxi</h3>
 
@@ -336,21 +360,21 @@ Data Analyst specializing in analytics, dashboards, and automation. I transform 
     </div>
 
     <div class="cert-card">
-      <img src="images/Google-Advanced-DA.jpg" alt="">
+      <img src="images/Google-Advanced-DA.jpg" alt="Google Advanced Data Analytics Certificate">
       <div class="cert-overlay">
         <button onclick="openLightbox('images/Google-Advanced-DA.jpg')">View Certificate</button>
       </div>
     </div>
 
     <div class="cert-card">
-      <img src="images/TCS-ION.jpg" alt="">
+      <img src="images/TCS-ION.jpg" alt="TCS iON Career Edge Certificate">
       <div class="cert-overlay">
         <button onclick="openLightbox('images/TCS-ION.jpg')">View Certificate</button>
       </div>
     </div>
 
     <div class="cert-card">
-      <img src="images/SQL.jpg" alt="">
+      <img src="images/SQL.jpg" alt="SQL Certificate">
       <div class="cert-overlay">
         <button onclick="openLightbox('images/SQL.jpg')">View Certificate</button>
       </div>
@@ -413,13 +437,19 @@ Data Analyst specializing in analytics, dashboards, and automation. I transform 
     <!-- RIGHT SIDE FORM -->
     <div class="contact-right">
 
-      <form action="mailto:aditipatil3200@gmail.com" method="post" enctype="text/plain">
+      <form id="contactForm">
 
-        <input type="text" placeholder="Enter Your Name" required>
-        <input type="email" placeholder="Enter Your Mail Id" required>
-        <input type="text" placeholder="Enter Subject Of The Mail" required>
+        <label class="sr-only" for="cf-name">Your Name</label>
+        <input type="text" id="cf-name" name="name" placeholder="Enter Your Name" required>
 
-        <textarea rows="5" placeholder="Enter Your Message Here" required></textarea>
+        <label class="sr-only" for="cf-email">Your Email</label>
+        <input type="email" id="cf-email" name="email" placeholder="Enter Your Mail Id" required>
+
+        <label class="sr-only" for="cf-subject">Subject</label>
+        <input type="text" id="cf-subject" name="subject" placeholder="Enter Subject Of The Mail" required>
+
+        <label class="sr-only" for="cf-message">Message</label>
+        <textarea rows="5" id="cf-message" name="message" placeholder="Enter Your Message Here" required></textarea>
 
         <button type="submit" class="send-btn">
           Submit <i class="fas fa-paper-plane"></i>

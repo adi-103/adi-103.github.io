@@ -24,11 +24,51 @@ function openLightbox(src){
   const img = document.getElementById("lightbox-img");
 
   img.src = src;
+  img.alt = "Certificate preview";
   lightbox.style.display = "flex";
 }
 
 function closeLightbox(){
   document.getElementById("lightbox").style.display = "none";
+}
+
+// ===== MOBILE NAV TOGGLE =====
+const navToggle = document.getElementById("navToggle");
+const navLinksEl = document.getElementById("navLinks");
+
+if (navToggle && navLinksEl) {
+  navToggle.addEventListener("click", () => {
+    const isOpen = navLinksEl.classList.toggle("open");
+    navToggle.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  });
+
+  navLinksEl.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinksEl.classList.remove("open");
+      navToggle.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+// ===== CONTACT FORM =====
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const name = document.getElementById("cf-name").value;
+    const email = document.getElementById("cf-email").value;
+    const subject = document.getElementById("cf-subject").value;
+    const message = document.getElementById("cf-message").value;
+
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    const mailtoLink = `mailto:aditipatil3200@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    window.location.href = mailtoLink;
+  });
 }
 
 

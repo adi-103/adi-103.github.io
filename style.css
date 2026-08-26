@@ -45,6 +45,87 @@ font-weight:500;
 color:#0ea5a4;
 }
 
+/* screen-reader only text (used for form labels) */
+.sr-only{
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+
+/* MOBILE NAV TOGGLE (hamburger) */
+.nav-toggle{
+  display:none;
+  flex-direction:column;
+  justify-content:center;
+  gap:5px;
+  width:32px;
+  height:32px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  padding:0;
+}
+
+.nav-toggle span{
+  display:block;
+  width:100%;
+  height:2px;
+  background:#0f172a;
+  border-radius:2px;
+  transition:0.3s ease;
+}
+
+.nav-toggle.open span:nth-child(1){
+  transform:translateY(7px) rotate(45deg);
+}
+.nav-toggle.open span:nth-child(2){
+  opacity:0;
+}
+.nav-toggle.open span:nth-child(3){
+  transform:translateY(-7px) rotate(-45deg);
+}
+
+@media(max-width:768px){
+  .nav-toggle{
+    display:flex;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:white;
+    flex-direction:column;
+    gap:0;
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.35s ease;
+    box-shadow:0 8px 15px rgba(0,0,0,0.06);
+  }
+
+  .nav-links.open{
+    max-height:400px;
+  }
+
+  .nav-links li{
+    width:100%;
+    text-align:center;
+  }
+
+  .nav-links a{
+    display:block;
+    padding:16px;
+    border-top:1px solid #f1f5f9;
+  }
+}
+
 
 /* ================= HERO FIX ONLY ================= */
 
@@ -154,7 +235,9 @@ color:#0ea5a4;
 .hero-image img{
   width:420px;
   height:420px;
-  object-fit:cover;
+  object-fit:contain;
+  object-position:top;
+  background:#ffffff;
   border-radius:50%;
   box-shadow:0 20px 40px rgba(0,0,0,0.15);
 }
@@ -174,28 +257,6 @@ color:#0ea5a4;
     width:280px;
     height:280px;
   }
-}
-
-
-/* BUTTONS */
-.btn{
-padding:12px 26px;
-border-radius:30px;
-font-weight:600;
-text-decoration:none;
-margin-right:10px;
-transition:.3s;
-}
-
-.primary{background:#0ea5a4;color:white;}
-.primary:hover{background:#028a87;}
-
-.outline{border:2px solid #0ea5a4;color:#0ea5a4;}
-.outline:hover{background:#0ea5a4;color:white;}
-
-.gradient{
-background:linear-gradient(135deg,#0ea5a4,#2563eb);
-color:white;
 }
 
 
@@ -334,6 +395,14 @@ border-radius:8px;
 border:1px solid #ccc;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible{
+  outline:2px solid #0ea5a4;
+  outline-offset:2px;
+}
+
 
 /* ================= PROJECTS FIX ================= */
 
@@ -415,43 +484,6 @@ border:1px solid #ccc;
 }
 
 /* ================= CERTIFICATES ================= */
-
-.cert-section{
-  padding:100px 10%;
-  background:#f6f8fb;
-  text-align:center;
-}
-
-/* grid */
-.cert-grid{
-  margin-top:50px;
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:30px;
-}
-
-/* card */
-.cert-card{
-  background:white;
-  padding:18px;
-  border-radius:16px;
-  box-shadow:0 10px 25px rgba(0,0,0,0.06);
-  transition:0.3s ease;
-}
-
-.cert-card:hover{
-  transform:translateY(-6px);
-  box-shadow:0 18px 35px rgba(0,0,0,0.12);
-}
-
-/* image */
-.cert-card img{
-  width:100%;
-  border-radius:10px;
-  display:block;
-}
-
-/* ================= CERTIFICATE CARDS ================= */
 
 .cert-section{
   padding:100px 10%;
@@ -576,6 +608,34 @@ border:1px solid #ccc;
   box-shadow:0 8px 22px rgba(0,0,0,0.06);
 }
 
+/* bullet points inside experience cards */
+.card-bullets{
+  list-style: none;
+  margin-top: 14px;
+  padding: 0;
+  text-align: left;
+}
+
+.card-bullets li{
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.card-bullets li::before{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #0ea5a4;
+}
+
 /* dot */
 .timeline-item::after{
   content:"";
@@ -590,6 +650,27 @@ border:1px solid #ccc;
 
 .timeline-item.right::after{
   left:-7px;
+}
+
+@media(max-width:700px){
+  .timeline::before{
+    left:20px;
+  }
+
+  .timeline-item,
+  .timeline-item.left,
+  .timeline-item.right{
+    width:100%;
+    left:0;
+    text-align:left;
+    padding:16px 16px 16px 55px;
+  }
+
+  .timeline-item::after,
+  .timeline-item.right::after{
+    left:14px;
+    right:auto;
+  }
 }
 
 /* ================= CONTACT ================= */
